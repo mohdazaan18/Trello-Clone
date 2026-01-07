@@ -4,11 +4,11 @@ import Navbar from './Navbar'
 
 const MainLayout = () => {
   return (
-    <div className='bg-background w-full min-h-screen'>
-        <Navbar/>
-        <Outlet/>
+    <div className="bg-background w-full min-h-screen flex flex-col">
+      <Navbar />
+      <Outlet />
     </div>
-  )
-}
+  );
+};
 
 export default MainLayout
