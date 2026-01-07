@@ -6,7 +6,9 @@ const MainLayout = () => {
   return (
     <div className="bg-background w-full min-h-screen flex flex-col">
       <Navbar />
-      <Outlet />
+      <div className='flex-1'>
+        <Outlet />
+      </div>
     </div>
   );
 };
