@@ -88,7 +88,7 @@ const BoardDetails = () => {
                 </AppBar>
                 </Box>
             </div>
-            <div className="relative flex-1 w-full overflow-hidden">
+            <div className="relative h-[calc(100vh-104px)] w-full overflow-hidden">
                 <div style={{backgroundImage: `url(${board?.prefs?.backgroundImage})`}} className='w-full inset-0 absolute bg-cover bg-center'/>
                 <div className="relative h-full overflow-x-auto overflow-y-hidden ">
                     <div className='flex gap-3 px-3 py-3'>
