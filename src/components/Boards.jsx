@@ -41,7 +41,7 @@ const Boards = () => {
   };
 
   return (
-    <div className="w-[85%] flex flex-col mx-30 my-16 gap-8">
+    <div className="w-[85%] h-[calc(100vh-104px)] flex flex-col mx-30 pt-12 gap-8">
       <div className="text-heading flex flex-col gap-6">
         <p className="text-2xl font-bold">YOUR WORKSPACES</p>
         <div className="flex justify-start items-center gap-3">
