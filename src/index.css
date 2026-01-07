@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(240, 3%, 13%);
+  --color-heading: hsl(220, 4%, 67%);
+  --color-header : hsl(240, 2%, 88%);
+  --color-title : hsl(218, 54%, 20%);
+  --color-foreground : hsl(225, 4%, 82%);
+  --color-list : hsl(69, 64%, 4%);
+}
