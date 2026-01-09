@@ -6,7 +6,7 @@ import {
   createChecklist,
   addChecklistItem,
   updateChecklistItem,
-} from "../api/trello";
+} from "../../api/trello";
 
 const CardModal = ({ open, onClose, card }) => {
   const [lists, setLists] = useState([]);

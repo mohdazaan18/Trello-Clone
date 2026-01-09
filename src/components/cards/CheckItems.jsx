@@ -1,5 +1,5 @@
 import { RiCheckboxBlankCircleLine, RiCheckboxCircleFill } from "react-icons/ri";
-import { updateCardItem } from "../api/trello";
+import { updateCardItem } from "../../api/trello";
 
 const CheckItems = ({ item, onToggle, onOpen }) => {
   const { id, name, dueComplete } = item;

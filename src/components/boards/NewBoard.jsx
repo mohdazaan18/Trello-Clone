@@ -1,10 +1,12 @@
-import { Card } from '@mui/material'
-import CardContent from '@mui/material/CardContent';
-import CardMedia from '@mui/material/CardMedia';
-import Typography from '@mui/material/Typography';
-import CardActionArea from '@mui/material/CardActionArea';
+import React from "react";
 import { IoMdCreate } from "react-icons/io";
-import React from 'react'
+
+import {
+  Card,
+  CardContent,
+  Typography,
+  CardActionArea,
+} from "@mui/material";
 
 const NewBoard = ({showModal}) => {
   return (

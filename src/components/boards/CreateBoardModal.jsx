@@ -7,7 +7,7 @@ import {
   TextField,
 } from '@mui/material';
 import { useState } from 'react';
-import { createBoard } from '../api/trello';
+import { createBoard } from '../../api/trello';
 
 const CreateBoardModal = ({ open, onClose, onCreate }) => {
   const [name, setName] = useState('');

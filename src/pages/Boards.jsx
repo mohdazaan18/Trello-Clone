@@ -1,10 +1,12 @@
-import { getBoards } from "../api/trello";
-import React, { useEffect, useState } from 'react'
-import Board from "./Board";
-import { Avatar } from "@mui/material";
-import NewBoard from "./NewBoard";
-import CreateBoardModal from "./CreateBoardModal";
+import React, { useEffect, useState } from "react";
 
+import { getBoards } from "../api/trello";
+
+import Board from "../components/boards/Board";
+import NewBoard from "../components/boards/NewBoard";
+import CreateBoardModal from "../components/boards/CreateBoardModal";
+
+import { Avatar } from "@mui/material";
 
 
 const Boards = () => {

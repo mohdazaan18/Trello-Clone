@@ -1,15 +1,18 @@
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import CardMedia from '@mui/material/CardMedia';
-import Typography from '@mui/material/Typography';
-import Button from '@mui/material/Button';
-import CardActionArea from '@mui/material/CardActionArea';
-import CardActions from '@mui/material/CardActions';
+import { useEffect, useState } from "react";
 import { GoPlus } from "react-icons/go";
-import { createCard, getCardsForEachList } from '../api/trello';
-import { useEffect, useState } from 'react';
-import CheckItems from './CheckItems';
-import CardModal from './CardModal';
+
+import { createCard, getCardsForEachList } from "../../api/trello";
+
+import CheckItems from "../cards/CheckItems";
+import CardModal from "../cards/CardModal";
+
+import {
+  Card,
+  CardContent,
+  Typography,
+  CardActionArea,
+} from "@mui/material";
+
 
 const ListItem = ( {list} ) => {
     const {id, name} = list;

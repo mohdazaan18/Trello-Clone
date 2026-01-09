@@ -1,12 +1,18 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+
 import { getLists, getBoardById, createList } from "../api/trello";
-import AppBar from '@mui/material/AppBar';
-import Box from '@mui/material/Box';
-import Toolbar from '@mui/material/Toolbar';
-import IconButton from '@mui/material/IconButton';
-import ListItem from './ListItem';
-import { Card, CardActionArea, CardContent, Typography } from '@mui/material';
+import ListItem from "../components/lists/ListItem";
+
+import {
+  AppBar,
+  Box,
+  Toolbar,
+  IconButton,
+  Card,
+  CardContent,
+  Typography,
+} from "@mui/material";
 
 
 const BoardDetails = () => {

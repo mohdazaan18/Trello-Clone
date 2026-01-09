@@ -1,8 +1,8 @@
 import React from 'react'
 import { Route, Routes } from 'react-router-dom'
-import MainLayout from './components/MainLayout'
-import Boards from './components/Boards'
-import BoardDetails from './components/BoardDetails'
+import MainLayout from './layouts/MainLayout'
+import Boards from './pages/Boards'
+import BoardDetails from './pages/BoardDetails'
 
 const App = () => {
   return (

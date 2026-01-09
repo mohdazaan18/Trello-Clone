@@ -1,11 +1,13 @@
-import React from 'react'
-import AppBar from '@mui/material/AppBar';
-import Box from '@mui/material/Box';
-import Toolbar from '@mui/material/Toolbar';
-import IconButton from '@mui/material/IconButton';
+import React from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { FaLongArrowAltLeft } from "react-icons/fa";
-import { useLocation, useNavigate } from 'react-router-dom';
 
+import {
+  AppBar,
+  Box,
+  Toolbar,
+  IconButton,
+} from "@mui/material";
 
 const Navbar = () => {
   const navigate = useNavigate();
