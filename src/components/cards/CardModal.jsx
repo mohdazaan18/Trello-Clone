@@ -13,12 +13,14 @@ const CardModal = ({ open, onClose, card }) => {
   const [newTitle, setNewTitle] = useState("");
   const [itemText, setItemText] = useState({});
 
+  // show checklists for each card
   useEffect(() => {
     if (open && card?.id) {
       getChecklistsForCard(card.id).then(data => setLists(data));
     }
   }, [open, card?.id]);
 
+  // create checklist for each card
   const onAddList = async () => {
     if (!newTitle.trim()) return;
     const res = await createChecklist(card.id, newTitle);
@@ -26,6 +28,7 @@ const CardModal = ({ open, onClose, card }) => {
     setNewTitle("");
   };
 
+  // adding checklist item
   const onAddItem = async (listId) => {
     const text = itemText[listId];
     if (!text?.trim()) return;
@@ -39,6 +42,7 @@ const CardModal = ({ open, onClose, card }) => {
     setItemText({ ...itemText, [listId]: "" });
   };
 
+  // checklist item completion state
   const onToggle = async (listId, item) => {
     const next = item.state === "complete" ? "incomplete" : "complete";
     await updateChecklistItem(card.id, listId, item.id, next);

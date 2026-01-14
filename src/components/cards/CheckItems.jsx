@@ -4,6 +4,7 @@ import { updateCardItem } from "../../api/trello";
 const CheckItems = ({ item, onToggle, onOpen }) => {
   const { id, name, dueComplete } = item;
 
+  // handle checkbox state for each card
   async function handleCheck(e) {
     e.stopPropagation(); 
     await updateCardItem(id, {

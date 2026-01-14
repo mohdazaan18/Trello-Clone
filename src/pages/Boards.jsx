@@ -15,7 +15,7 @@ const Boards = () => {
   const [loading, setLoading] = useState(true);
   const [open, setOpen] = useState(false);
 
-  
+  // getting all boards info
   async function fetchData(){
     try{
       setLoading(true);
@@ -37,6 +37,7 @@ const Boards = () => {
   const showModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
 
+  // create new board by opening modal and storing new board in boards data
   const handleCreateBoard = (newBoard) => {
     setBoards(prev => [newBoard,...prev]);
     closeModal();

@@ -21,6 +21,7 @@ const ListItem = ( {list} ) => {
     const [title, setTitle] = useState("");
     const [selectedCard, setSelectedCard] = useState(null);
 
+    // get cards for each list
     useEffect(() => {
       async function fetchData(){
         const data = await getCardsForEachList(id);
@@ -29,6 +30,7 @@ const ListItem = ( {list} ) => {
     fetchData();
     },[id]);
     
+    // showing which items are checked
     function handleToggle(cardId) {
       setCheckItems((prev) =>
         prev.map((item) =>

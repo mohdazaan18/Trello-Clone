@@ -13,6 +13,7 @@ const Navbar = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
+  // remove back button from home
   const isHome = location.pathname === '/'
     return (
     <Box sx={{ flexGrow: 1 }} className='bg-background w-full h-12'>

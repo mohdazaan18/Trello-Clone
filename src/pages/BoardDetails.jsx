@@ -24,7 +24,7 @@ const BoardDetails = () => {
     const [listTitle, setListTitle] = useState("");
 
     
-
+    // showing lists for each board based on board id
     useEffect( () => {
         if(!boardId) return;
 
@@ -46,7 +46,7 @@ const BoardDetails = () => {
         fetchData();
     }, [boardId]);
 
-
+    // create new list
     const handleCreateList = async () => {
         if (!listTitle.trim()) return;
         try {
@@ -61,6 +61,7 @@ const BoardDetails = () => {
         }
     };
 
+    // cancel adding list
     const cancelCreateList = () => {
         setListTitle("");
         setAdding(false);

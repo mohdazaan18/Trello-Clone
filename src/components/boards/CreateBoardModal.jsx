@@ -13,6 +13,7 @@ const CreateBoardModal = ({ open, onClose, onCreate }) => {
   const [name, setName] = useState('');
   const [loading, setLoading] = useState(false);
 
+  // creating new board
   const handleCreate = async () => {
     if (!name.trim()) return;
 
